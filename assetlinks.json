@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.vinee393.twa",
-        "sha256_cert_fingerprints": ["DE:05:2F:27:E5:5B:97:E0:21:A9:BD:67:81:96:21:FC:2B:09:8C:44:27:94:10:1B:81:AC:A9:D3:2B:40:2E:53"]
-      }
-    }]
